@@ -779,6 +779,14 @@ p { text-wrap: pretty; }
 }
 </script>
 <link rel="alternate" type="application/rss+xml" title="명작팀 플레이 가이드" href="https://b38787-afk.github.io/lol-rank-landing/feed.xml"><script defer src="js/analytics.js"></script>
+<style id="header-actions-style">
+.header-actions { display:flex; gap:9px; align-items:center; flex:none; }
+.header-actions .btn { white-space:nowrap; }
+@media (max-width:400px) {
+  .header-actions { gap:7px; }
+  .header-actions .btn { font-size:13px; padding-inline:10px; }
+}
+</style>
 </head>
 <body>
 <input type="checkbox" id="promo-toggle" class="promo-toggle" checked>
@@ -814,9 +822,11 @@ p { text-wrap: pretty; }
         <a href="#reviews">후기</a>
         <a href="#faq">FAQ</a>
         <a href="guides/">플레이 가이드</a>
-        <a href="coach/">코치 지원</a>
       </nav>
-      <a href="#contact" class="btn btn-solid btn-header-cta">상담 문의</a>
+      <div class="header-actions">
+        <a href="coach/" class="btn btn-outline btn-header-cta">코치 지원</a>
+        <a href="#contact" class="btn btn-solid btn-header-cta">상담 문의</a>
+      </div>
     </div>
   </header>
 
