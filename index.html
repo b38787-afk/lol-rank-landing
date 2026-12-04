@@ -842,6 +842,22 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   #faq .faq-item__q { min-height:54px; padding-block:13px; font-size:15px; }
   #faq .faq-item__a { color:#cdbaa7; font-size:14px; line-height:1.72; }
 }
+/* Align section content with the phone hero, while full-width backgrounds stay full-width. */
+@media (max-width:880px) {
+  main .container.section, main .contact.container, .site-footer .container {
+    padding-inline:clamp(16px,5vw,30px);
+  }
+}
+@media (max-width:600px) {
+  main .section__title { color:#f6dfbd; text-shadow:none; }
+  main .steps-grid { position:relative; display:grid; gap:0; border-block:1px solid #4b3725; }
+  main .step { position:relative; display:grid; grid-template-columns:52px minmax(0,1fr); column-gap:10px; border:0; padding:16px 4px; }
+  main .step + .step { border-top:1px solid #3d2e20; }
+  main .step__num { grid-row:span 2; align-self:start; font-size:10px; margin:4px 0 0; color:#d7b180; }
+  main .step__title { font-size:17px; margin:0 0 6px; }
+  main .step__desc { color:#cebdab; }
+  #price .price-sub { margin-top:9px; color:#cebdab; }
+}
 </style>
 <script type="application/ld+json">
 {
