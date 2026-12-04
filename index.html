@@ -818,6 +818,30 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   .live-queue__row { padding-block:9px; }
   .live-queue__meta { font-size:12px; }
 }
+/* Finishing details for the phone layout only. */
+@media (max-width:600px) {
+  main .section:not(.hero) { padding-block:44px; }
+  main .section__head { gap:8px; margin-bottom:22px; }
+  main .section__title { font-size:clamp(25px,6.8vw,33px); line-height:1.24; letter-spacing:-.032em; }
+  main .section__desc, main .faq__desc { color:#c8b8a7; }
+  #services .cards-grid { gap:12px; }
+  #services .card { position:relative; padding:18px 17px; border-radius:14px; background:#19130f; }
+  #services .card:first-child { background:linear-gradient(140deg,#2e2116,#18130e 78%); border-color:#76512b; }
+  #services .card__head { margin-bottom:11px; }
+  #services .card__desc { color:#ccbaa7; margin-bottom:15px; }
+  #services .card__list { gap:7px; margin-bottom:17px; font-size:14px; }
+  #services .card__cta { display:grid; place-items:center; min-height:46px; width:100%; padding:10px; }
+  #price .price-table { border-color:#503b25; border-radius:14px; background:#16110d; }
+  #price .price-table__labels { color:#e4be86; font-weight:600; }
+  #price .price-table__unit { color:#c3af98; }
+  #price .price-table__row:not(.price-table__foot) { min-height:45px; }
+  #price .price-table__foot { background:#241a12; padding-inline:8px; margin-inline:-8px; border-radius:0 0 8px 8px; }
+  #price .price-table__foot .price-table__value { display:inline-flex; align-items:center; min-height:44px; padding-inline:8px; color:#ffcf87; }
+  #faq .faq__list { padding-inline:13px; border:1px solid #4b3725; border-radius:14px; background:#16110d; }
+  #faq .faq-item:last-child { border-bottom:0; }
+  #faq .faq-item__q { min-height:54px; padding-block:13px; font-size:15px; }
+  #faq .faq-item__a { color:#cdbaa7; font-size:14px; line-height:1.72; }
+}
 </style>
 <script type="application/ld+json">
 {
