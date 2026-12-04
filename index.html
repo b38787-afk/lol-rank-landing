@@ -842,6 +842,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   #faq .faq-item__q { min-height:54px; padding-block:13px; font-size:15px; }
   #faq .faq-item__a { color:#cdbaa7; font-size:14px; line-height:1.72; }
 }
+/* Prevent tablet and compact laptop content from sitting against the browser edge. */
+@media (min-width:881px) and (max-width:1267px) {
+  .hero.container, main .container.section, main .contact.container, .site-footer .container { padding-inline:24px; }
+}
 /* Align section content with the phone hero, while full-width backgrounds stay full-width. */
 @media (max-width:880px) {
   main .container.section, main .contact.container, .site-footer .container {
