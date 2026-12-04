@@ -733,3 +733,13 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
   html{scroll-behavior:auto}
   .hero *,.floating-cta,.dot{animation:none!important;transition:none!important}
 }
+/* Keep the final price link in the amount column and make the dialog dismissible. */
+@supports (overflow:clip) { .page-wrap { overflow:clip; } }
+.price-table__foot .price-table__value { grid-column:3; justify-self:end; white-space:nowrap; padding-block:8px; }
+.price-table__foot .price-table__name { min-width:0; overflow-wrap:normal; }
+.welcome-dialog { width:min(420px,calc(100% - 32px)); max-height:calc(100dvh - 32px); margin:auto; color:var(--text); }
+.welcome-dialog::backdrop { background:rgba(4,5,6,.78); backdrop-filter:blur(2px); }
+.welcome-dialog .promo-close { background:var(--panel); width:42px; height:42px; top:9px; right:9px; }
+.welcome-dialog .promo-dismiss { margin:9px auto 0; padding:10px 16px; min-height:42px; border:0; background:transparent; }
+.welcome-dialog .promo-live { padding-right:32px; }
+@media(max-height:460px) { .welcome-dialog { padding-top:22px; padding-bottom:16px; } .welcome-dialog .promo-desc { margin-bottom:14px; } }
